@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Enabot.PC/Enabot.PC.csproj" />
+  <Project Path="Enabot.Tutk/Enabot.Tutk.csproj" />
+</Solution>
